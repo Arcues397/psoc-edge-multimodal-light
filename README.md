@@ -156,4 +156,5 @@ Responsible for **complex semantic understanding and companionship**:
 
 # 10. License
 
-MIT License
+This project is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
+The README changes contributed by stellaris851 in [#19](https://github.com/Arcues397/psoc-edge-multimodal-light/pull/19) remain under the [original MIT terms](THIRD_PARTY_NOTICES.md).
